@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         
+        .green{
+            background: green; padding: 100px;
+        }
+        .flex{
+            margin: 20px;
+        }
+        @media(min-width: 500px) and (max-width: 900px)
+        {
+            .box{
+                display: flex; 
+                gap: 20px;
+            }
+        }
+        @media(min-width:900px)
+        {
+            .flex{
+                display: flex;
+                gap:20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="green"></div>
+    <div class="flex">
+        <div class="box">
+            <div class="green"></div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Exercitationem, facere!</p>
+        </div>
+        <div class="box"> 
+            <div class="green"></div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Exercitationem, facere!</p>
+        </div>
+        <div class="box">
+            <div class="green"></div>
+             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Exercitationem, facere!</p>
+        </div>
+        <div class="box"> 
+            <div class="green"></div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Exercitationem, facere!</p>
+        </div>
+        </div>
+</body>
+</html>

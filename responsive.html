@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<head lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- yo tag compulsory for responsive  -->
+    <title>Document</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+        }
+
+        @media (max-width: 500px) {
+            .box {
+                background: red;
+            }
+        }
+
+        @media (min-width: 500px) and (max-width: 800px) {
+            .box {
+                background: green;
+            }
+        }
+
+        @media (min-width: 800px) and (max-width: 1200px) {
+            .box {
+                background: skyblue;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .box {
+                background: saddlebrown;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</div>
+</body>
+
+</html>

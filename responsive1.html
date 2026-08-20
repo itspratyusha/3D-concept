@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0; padding:0; box-sizing: border-box;
+        }
+        .box{
+            border: 2px solid black;
+            padding:20px;
+            width: 100%;
+        }
+        .flex{
+            display: flex;
+            flex-direction: column;
+        }
+        @media(min-width: 500px) and (max-width: 900px)
+        {
+            .flex{
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+            .c{width: 50%;}
+            .d{width: 50%;}
+        }
+        @media(min-width: 900px)
+        {
+            .flex{
+                flex-direction: row; flex-wrap:wrap;
+            }
+            .a{width: 100%; order:1;}
+            .b{width:50%; order:3;}
+            .c{width: 25%; order:2;}
+            .d{width: 25%; order:4;}
+            .e{width: 100%; order:5;}
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="flex">
+        <div class="box a">Header</div>
+        <div class="box b">main</div>
+        <div class="box c">left</div>
+        <div class="box d">right</div>
+        <div class="box e">footer</div>
+    </div>
+</body>
+</html>
